@@ -32,7 +32,7 @@ bun run dev
 3. Open your browser and go to:
 
 ```text
-http://localhost:5173
+http://localhost:3000
 ```
 
 ## Run with npm
@@ -47,26 +47,6 @@ npm install
 
 ```bash
 npm run dev
-```
-
-3. Open your browser and go to:
-
-```text
-http://localhost:3000
-```
-
-### Running with bun
-
-1. Install dependencies:
-
-```bash
-bun install
-```
-
-2. Start dev server:
-
-```bash
-bun run dev
 ```
 
 3. Open your browser and go to:
