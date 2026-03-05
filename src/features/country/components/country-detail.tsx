@@ -4,7 +4,6 @@ interface CountryDetailProps {
   country: Country;
   className?: string;
 }
-
 function formatCurrencies(country: Country): string {
   const entries = Object.entries(country.currencies);
   if (entries.length === 0) return "—";
